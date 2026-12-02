@@ -215,8 +215,8 @@ is thus
 
 .. math::
 
-   \mathbf{F}_i = -\frac{\partial E^{(6)}_{disp}}{\partial \mathbf{s}_i}
-   = s_6 \sum^{N_{at}}_{j=1} \sum_{L}^* \dfrac{C_{6,ij}}{R^6_{ij}}
+   \mathbf{F}_i &= -\frac{\partial E^{(6)}_{disp}}{\partial \mathbf{s}_i} \\
+   &= s_6 \sum^{N_{at}}_{j=1} \sum_{L}^* \dfrac{C_{6,ij}}{R^6_{ij}}
    \left[f_{damp}(R_{ij})\,g'_{smooth}(R_{ij}) + g_{smooth}(R_{ij})
    \left(f'_{damp}(R_{ij}) - \frac{6f_{damp}(R_{ij})}{R_{ij}}\right)\right]
    \frac{\partial R_{ij}}{\partial \mathbf{s}_i}
